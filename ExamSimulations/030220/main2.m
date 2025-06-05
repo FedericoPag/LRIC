@@ -17,7 +17,7 @@ s = lsim(minreal(M/(1-M)),r);
 deta = 0.1;
 %%
 n = 2;
-c = 1;
+c = 1; 
 for k=n+1:N
     support = zeros(3*n+3,2*n+N+1);
     support(2:2*n+2,1:2*n+1) = eye(2*n+1);
